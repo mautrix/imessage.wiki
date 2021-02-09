@@ -1,12 +1,12 @@
 ## Requirements
 ### Compilation (optional)
 * Go 1.13+ (download & installation instructions at https://golang.org/dl/)
+* libolm3 with dev headers (`brew install libolm`)
 
 ### Runtime
 * A computer running a reasonably new version of macOS
 * A Matrix homeserver that supports application services (e.g. [Synapse](https://github.com/matrix-org/synapse))
 * A [websocket proxy](https://github.com/tulir/mautrix-wsproxy) to receive appservice transactions
-* libolm3 (`brew install libolm`)
 
 ## Installation
 You may either compile the bridge manually or download a prebuilt executable from the mau.dev CI.
@@ -19,6 +19,7 @@ You may either compile the bridge manually or download a prebuilt executable fro
 ### Downloading a prebuilt executable
 1. Go to https://mau.dev/tulir/mautrix-imessage/pipelines?scope=branches&page=1
 2. Find the entry for the `master` branch and click the download button on the right-hand side in the list.
+   * There are three entries: universal, arm64 (Apple Silicon) and amd64 (Intel). You can either pick universal or the specific architecture depending on what Mac you have.
 3. Extract the downloaded zip file into a new directory.
 
 ## Configuring and running
